@@ -2,7 +2,7 @@
   "meta": {
     "preset_name": "PipidonDrakona Default",
     "description": "Мой набор под Windows 11",
-    "version": "1.8",
+    "version": "1.9",
     "last_updated": "2026-12-08"
   },
   "winget_apps": [
@@ -52,11 +52,6 @@
       "exactMatch": false
     },
     {
-      "name": "WinRAR",
-      "id": "RARLab.WinRAR",
-      "exactMatch": false
-    },
-    {
       "name": "WinSCP",
       "id": "WinSCP.WinSCP",
       "exactMatch": false
@@ -74,11 +69,6 @@
     {
       "name": "Revo Uninstaller",
       "id": "RevoUninstaller.RevoUninstaller",
-      "exactMatch": false
-    },
-    {
-      "name": "Flow Launcher",
-      "id": "Flow-Launcher.Flow-Launcher",
       "exactMatch": false
     },
     {
