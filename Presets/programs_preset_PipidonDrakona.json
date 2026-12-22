@@ -2,8 +2,8 @@
   "meta": {
     "preset_name": "PipidonDrakona Default",
     "description": "Мой набор под Windows 11",
-    "version": "1.9",
-    "last_updated": "2026-12-14"
+    "version": "1.10",
+    "last_updated": "2026-12-23"
   },
   "winget_apps": [
     {
@@ -39,11 +39,6 @@
     {
       "name": "VLC Media Player",
       "id": "VideoLAN.VLC",
-      "exactMatch": false
-    },
-    {
-      "name": "Flameshot",
-      "id": "Flameshot.Flameshot",
       "exactMatch": false
     },
     {
