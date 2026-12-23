@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "preset_name": "Universal",
+    "description": "Универсальный набор программ для сервиса",
+    "version": "1.0",
+    "last_updated": "2026-12-23"
+  },
+  "winget_apps": [
+    {
+      "name": "Google Chrome",
+      "id": "Google.Chrome",
+      "exactMatch": false
+    },
+    {
+      "name": "VLC Media Player",
+      "id": "VideoLAN.VLC",
+      "exactMatch": false
+    },
+    {
+      "name": "FluentCleaner",
+      "id": "Builtbybel.FluentCleaner",
+      "exactMatch": false
+    },
+    {
+      "name": "Revo Uninstaller",
+      "id": "RevoUninstaller.RevoUninstaller",
+      "exactMatch": false
+    },
+    {
+      "name": "WinRAR",
+      "id": "RARLab.WinRAR",
+      "exactMatch": false
+    },
+    {
+      "name": "7-Zip",
+      "id": "7zip.7zip",
+      "exactMatch": false
+    }
+  ]
+}
